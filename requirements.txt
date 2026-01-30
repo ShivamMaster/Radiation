@@ -1,0 +1,9 @@
+pyradiomics
+SimpleITK
+pandas
+scikit-learn
+openpyxl
+xgboost
+numpy
+matplotlib
+seaborn
